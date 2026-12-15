@@ -21,7 +21,14 @@ Nếu ước lượng phần chênh lệch recall theo nguyên nhân, ghi cách 
 
 ## Căn cứ sửa nhãn
 
-Ghi số thứ tự thao tác trong `fixes.csv`, lý do và phép đo LiDAR đã kiểm. Ghi phần chất lượng nhãn khôi phục khi coach trả kết quả.
+Toàn bộ 30 thao tác trong `ket-qua/fixes.csv` được chọn thuần từ tính nhất quán vật lý của nhãn, số điểm LiDAR (`support.csv`) và phép bù chuyển động ego (`ego.json`), không sử dụng dự đoán `v1`/`v2` và đã kiểm tuần tự không lỗi định dạng:
+
+- **Dòng 1–7 (`merge`, 7 thao tác):** Gộp các cặp track cùng class, cùng kích thước bị tách ID sau khoảng trống 1–2 frame; sau bù ego, khoảng cách tâm chỉ `0,012–0,133 m` và lệch góc hướng `< 9°`.
+- **Dòng 8–15 (`set_class`, 8 thao tác):** Đồng nhất class cho 8 track bị gán lẫn 2 class trên cùng một vật thể vật lý theo class đa số và kích thước trung vị đám điểm LiDAR (dòng 12 áp sau dòng 1 để đồng nhất trọn track đã gộp).
+- **Dòng 16–22 (`set_size`, 7 thao tác):** Chuẩn hóa `(l, w, h)` về trung vị ổn định của track cho 7 xe lớn (`pts_med = 174–714`) bị co/nhảy chiều dài đột ngột với biên độ `2,71–4,30 m` ở 1–3 frame.
+- **Dòng 23–30 (`set_yaw`, 8 thao tác):** Sửa 8 frame cô lập bị lật hướng `150°–180°` so với hai frame liền kề trên các hộp có `26–137` điểm LiDAR.
+- **Lỗi không xóa vội và khuyến nghị ngoài 30 thao tác:** Không dùng `delete_label` cho các đoạn `0` điểm LiDAR kéo dài xảy ra đồng loạt trên nhiều track ở `sequence_03` (frame `38–50`) và `sequence_04` (frame `10–24`) vì phù hợp với che khuất cảm biến (`SNS`) hơn là nhãn ma (`LBL`). Khuyến nghị đội dữ liệu bổ sung kiểm tra tự động (bất biến class theo track, nhảy kích thước, lật yaw `> 90°`, đứt track bù ego) để xử lý phần lỗi còn lại ngoài ngân sách 30 thao tác.
+- **Chất lượng nhãn khôi phục (từ coach):** *(cập nhật khi coach trả điểm tổng hợp sau mốc `fixes-d28`)*.
 
 ## Phát hiện
 

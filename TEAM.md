@@ -5,10 +5,10 @@
 
 | Họ và tên | MSSV | Vai trò | Phần việc |
 | --- | --- | --- | --- |
-|Phạm Quang Nam | 2A202603111  | Trưởng báo cáo, Điều phối | |
-|Trần Đức Hải | 2A202603151   | Trưởng đánh giá | |
-|Đào Vũ Ngọc Anh | 2A202603071   | Trưởng sửa nhãn | |
-|Nguyễn Sơn Tùng | 2A202603053   | Trưởng phân loại | |
+|Phạm Quang Nam | 2A202603111  | Trưởng báo cáo, Điều phối | T1: `TEAM.md`; điều phối giờ và mốc nộp; T6: `report/team/group_report.md`, `ket-qua/decision.md`, `ket-qua/present.pdf`; tag `nop-d28` |
+|Trần Đức Hải | 2A202603151   | Trưởng đánh giá | T2: `ket-qua/metrics_repro.md`; T3: `ket-qua/slices.md`; T4: phân loại 12 episode, phản biện 5 |
+|Đào Vũ Ngọc Anh | 2A202603071   | Trưởng sửa nhãn | T4: phân loại 11 episode, phản biện 5; T5: `ket-qua/fixes.csv` (30 thao tác); mục Căn cứ sửa nhãn trong báo cáo nhóm |
+|Nguyễn Sơn Tùng | 2A202603053   | Trưởng phân loại | T4: `ket-qua/triage.json`, `ket-qua/sample40.json`; phân loại 19 episode, phản biện 5; hợp nhất 40/40 |
 
 | Mã | Vai trò | Dẫn chặng | Việc chính |
 | --- | --- | --- | --- |

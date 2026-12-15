@@ -5,7 +5,10 @@
 
 | Họ và tên | MSSV | Vai trò | Phần việc |
 | --- | --- | --- | --- |
-| | | | |
+|Phạm Quang Nam | 2A202603111  | Trưởng báo cáo, Điều phối | |
+|Trần Đức Hải | 2A202603151   | Trưởng đánh giá | |
+|Đào Vũ Ngọc Anh | 2A202603071   | Trưởng sửa nhãn | |
+|Nguyễn Sơn Tùng | 2A202603053   | Trưởng phân loại | |
 
 | Mã | Vai trò | Dẫn chặng | Việc chính |
 | --- | --- | --- | --- |

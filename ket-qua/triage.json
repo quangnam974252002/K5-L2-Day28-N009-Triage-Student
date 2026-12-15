@@ -1,0 +1,202 @@
+[
+  {
+    "ep": "05-cls-L1447-33",
+    "root_cause": "MDL",
+    "evidence": "05-cls-L1447-33 (cls, cls=2, 1 frame, track_len=5, dist_med=62.79m, pts_med=62.0, pts_min=62, near_gap=false, co_eps=11, speed~13.1m/s, score=0.85, iou=0.83): class dự đoán khác nhãn (iou=0.83, score=0.85) trong khi hình học khớp tương đối và nhãn ổn định (lab_size_jump=1.08, lab_yaw_jump=3.2); nghi MDL phân loại sai, cần xác nhận class nhãn trên BEV. So sánh v1/v2: có ở v1."
+  },
+  {
+    "ep": "01-size-L1182-8",
+    "root_cause": "LBL",
+    "evidence": "01-size-L1182-8 (size, cls=3, 18 frame, track_len=20, dist_med=29.85m, pts_med=615.0, pts_min=126, near_gap=false, co_eps=56, speed~4.3m/s, score=0.95, iou=0.57): mismatch kích thước với nhãn nhảy kích thước lớn (lab_size_jump=11.27, lab_yaw_jump=4.9 deg), có điểm LiDAR (pts_med=615.0); nghi LBL (hộp nhãn không ổn định), cần so với đám điểm. So sánh v1/v2: không có ở v1 (chỉ v2)."
+  },
+  {
+    "ep": "02-id-L1118-3",
+    "root_cause": "MDL",
+    "evidence": "02-id-L1118-3 (id, cls=1, 1 frame, track_len=4, dist_med=29.73m, pts_med=33.0, pts_min=33, near_gap=false, co_eps=8, speed~0.2m/s, score=0.68, iou=0.94): ID switch không sát gap (near_gap=false), có hỗ trợ LiDAR (pts_med=33.0) iou=0.94, other_ids=[20018, 20026]; nhãn di chuyển ổn định (lab_size_jump=0.57, lab_yaw_jump=4.7), nghi tracker/model v2 (MDL). So sánh v1/v2: không có ở v1 (chỉ v2)."
+  },
+  {
+    "ep": "04-id-L1361-39",
+    "root_cause": "MDL",
+    "evidence": "04-id-L1361-39 (id, cls=2, 1 frame, track_len=7, dist_med=37.63m, pts_med=270.0, pts_min=270, near_gap=false, co_eps=6, speed~9.1m/s, score=0.95, iou=0.92): ID switch không sát gap (near_gap=false), có hỗ trợ LiDAR (pts_med=270.0) iou=0.92, other_ids=[20225, 20227]; nhãn di chuyển ổn định (lab_size_jump=1.96, lab_yaw_jump=1.9), nghi tracker/model v2 (MDL). So sánh v1/v2: không có ở v1 (chỉ v2)."
+  },
+  {
+    "ep": "04-size-L1416-58",
+    "root_cause": "LBL",
+    "evidence": "04-size-L1416-58 (size, cls=3, 2 frame, track_len=2, dist_med=62.88m, pts_med=90.5, pts_min=82, near_gap=false, co_eps=4, speed~3.8m/s, score=0.94, iou=0.57): mismatch kích thước với nhãn nhảy kích thước lớn (lab_size_jump=4.79, lab_yaw_jump=179.3 deg), có điểm LiDAR (pts_med=90.5); nghi LBL (hộp nhãn không ổn định), cần so với đám điểm. So sánh v1/v2: không có ở v1 (chỉ v2)."
+  },
+  {
+    "ep": "05-id-L1370-27",
+    "root_cause": "PRC",
+    "evidence": "05-id-L1370-27 (id, cls=2, 1 frame, track_len=3, dist_med=28.91m, pts_med=573.0, pts_min=573, near_gap=true, co_eps=9, speed~1.0m/s, score=0.99, iou=0.89): ID switch xảy ra sát khoảng đứt dữ liệu (near_gap=true, co_eps=9), other_ids=[20265, 20280]; nghi PRC gây đứt chuỗi, cần đối chiếu v1 cùng vị trí. So sánh v1/v2: không có ở v1 (chỉ v2)."
+  },
+  {
+    "ep": "01-id-P20318-58",
+    "root_cause": "MDL",
+    "evidence": "01-id-P20318-58 (id, cls=1, 1 frame, track_len=4, dist_med=34.21m, pts_med=119.0, pts_min=119, near_gap=false, co_eps=13, score=0.97, iou=0.94): ID switch không sát gap (near_gap=false), có hỗ trợ LiDAR (pts_med=119.0) iou=0.94, other_ids=[1404, 1434]; nhãn di chuyển ổn định (lab_size_jump=None, lab_yaw_jump=None), nghi tracker/model v2 (MDL). So sánh v1/v2: không có ở v1 (chỉ v2)."
+  },
+  {
+    "ep": "04-id-L1337-32",
+    "root_cause": "MDL",
+    "evidence": "04-id-L1337-32 (id, cls=1, 1 frame, track_len=10, dist_med=46.1m, pts_med=28.0, pts_min=28, near_gap=false, co_eps=5, speed~12.7m/s, score=0.63, iou=0.95): ID switch không sát gap (near_gap=false), có hỗ trợ LiDAR (pts_med=28.0) iou=0.95, other_ids=[20206, 20221]; nhãn di chuyển ổn định (lab_size_jump=0.65, lab_yaw_jump=5.5), nghi tracker/model v2 (MDL). So sánh v1/v2: không có ở v1 (chỉ v2)."
+  },
+  {
+    "ep": "05-size-L1305-23",
+    "root_cause": "LBL",
+    "evidence": "05-size-L1305-23 (size, cls=1, 3 frame, track_len=6, dist_med=67.14m, pts_med=36.0, pts_min=33, near_gap=true, co_eps=17, speed~10.9m/s, score=0.70, iou=0.55): mismatch kích thước với nhãn nhảy kích thước lớn (lab_size_jump=6.94, lab_yaw_jump=1.7 deg), có điểm LiDAR (pts_med=36.0); nghi LBL (hộp nhãn không ổn định), cần so với đám điểm. So sánh v1/v2: có ở v1."
+  },
+  {
+    "ep": "04-yaw-L1282-21",
+    "root_cause": "LBL",
+    "evidence": "04-yaw-L1282-21 (yaw, cls=4, 3 frame, track_len=4, dist_med=36.62m, pts_med=19.0, pts_min=14, near_gap=false, co_eps=62, speed~2.9m/s, score=0.64, iou=0.71): lệch hướng dự đoán nhưng nhãn tự nhảy hướng lớn (lab_yaw_jump=160.8 deg, lab_size_jump=0.1); nghi LBL (hướng nhãn lật/không ổn định), cần kiểm tra BEV. So sánh v1/v2: không có ở v1 (chỉ v2)."
+  },
+  {
+    "ep": "05-id-P20280-27",
+    "root_cause": "PRC",
+    "evidence": "05-id-P20280-27 (id, cls=2, 1 frame, track_len=3, dist_med=29.98m, pts_med=260.0, pts_min=260, near_gap=true, co_eps=9, score=0.97, iou=0.93): ID switch xảy ra sát khoảng đứt dữ liệu (near_gap=true, co_eps=9), other_ids=[1368, 1370]; nghi PRC gây đứt chuỗi, cần đối chiếu v1 cùng vị trí. So sánh v1/v2: không có ở v1 (chỉ v2)."
+  },
+  {
+    "ep": "03-id-L1377-57",
+    "root_cause": "LBL",
+    "evidence": "03-id-L1377-57 (id, cls=1, 1 frame, track_len=8, dist_med=36.76m, pts_med=45.0, pts_min=45, near_gap=false, co_eps=5, speed~0.1m/s, score=0.86, iou=0.76): ID switch kèm nhãn nhảy hướng lớn (lab_yaw_jump=177.0 deg), iou=0.76, other_ids=[20252, 20262]; nghi LBL (hướng nhãn không ổn định) gây tracker bám sai. So sánh v1/v2: không có ở v1 (chỉ v2)."
+  },
+  {
+    "ep": "03-id-L1334-48",
+    "root_cause": "SNS",
+    "evidence": "03-id-L1334-48 (id, cls=1, 1 frame, track_len=22, dist_med=29.25m, pts_med=0.0, pts_min=0, near_gap=false, co_eps=17, speed~0.1m/s, score=0.38, iou=0.72): track có ID switch nhưng hộp không có điểm LiDAR (pts_med=0, pts_min=0) ở 29.25 m, score=0.38; nghi SNS/thiếu hỗ trợ điểm làm tracker mất ổn định. So sánh v1/v2: có ở v1."
+  },
+  {
+    "ep": "03-id-L1170-18",
+    "root_cause": "LBL",
+    "evidence": "03-id-L1170-18 (id, cls=4, 1 frame, track_len=6, dist_med=11.13m, pts_med=599.0, pts_min=599, near_gap=false, co_eps=11, speed~4.9m/s, score=0.93, iou=0.83): ID switch kèm nhãn nhảy hướng lớn (lab_yaw_jump=177.2 deg), iou=0.83, other_ids=[20038, 20066]; nghi LBL (hướng nhãn không ổn định) gây tracker bám sai. So sánh v1/v2: không có ở v1 (chỉ v2)."
+  },
+  {
+    "ep": "05-id-L1447-33",
+    "root_cause": "PRC",
+    "evidence": "05-id-L1447-33 (id, cls=2, 2 frame, track_len=5, dist_med=59.66m, pts_med=71.0, pts_min=62, near_gap=true, co_eps=11, speed~13.1m/s, score=0.89, iou=0.77): ID switch xảy ra sát khoảng đứt dữ liệu (near_gap=true, co_eps=11), other_ids=[20327, 20338]; nghi PRC gây đứt chuỗi, cần đối chiếu v1 cùng vị trí. So sánh v1/v2: có ở v1."
+  },
+  {
+    "ep": "02-id-P20092-22",
+    "root_cause": "MDL",
+    "evidence": "02-id-P20092-22 (id, cls=1, 1 frame, track_len=16, dist_med=38.64m, pts_med=52.0, pts_min=52, near_gap=false, co_eps=5, score=0.84, iou=0.74): ID switch không sát gap (near_gap=false), có hỗ trợ LiDAR (pts_med=52.0) iou=0.74, other_ids=[1177, 1212]; nhãn di chuyển ổn định (lab_size_jump=None, lab_yaw_jump=None), nghi tracker/model v2 (MDL). So sánh v1/v2: không có ở v1 (chỉ v2)."
+  },
+  {
+    "ep": "04-size-L1348-29",
+    "root_cause": "LBL",
+    "evidence": "04-size-L1348-29 (size, cls=1, 5 frame, track_len=6, dist_med=35.23m, pts_med=150.0, pts_min=17, near_gap=false, co_eps=7, speed~14.1m/s, score=0.87, iou=0.55): mismatch kích thước với nhãn nhảy kích thước lớn (lab_size_jump=5.7, lab_yaw_jump=4.2 deg), có điểm LiDAR (pts_med=150.0); nghi LBL (hộp nhãn không ổn định), cần so với đám điểm. So sánh v1/v2: có ở v1."
+  },
+  {
+    "ep": "01-cls-L1196-10",
+    "root_cause": "MDL",
+    "evidence": "01-cls-L1196-10 (cls, cls=2, 5 frame, track_len=5, dist_med=36.23m, pts_med=58.0, pts_min=19, near_gap=false, co_eps=12, speed~12.1m/s, score=0.81, iou=0.81): class dự đoán khác nhãn (iou=0.81, score=0.81) trong khi hình học khớp tương đối và nhãn ổn định (lab_size_jump=1.12, lab_yaw_jump=5.1); nghi MDL phân loại sai, cần xác nhận class nhãn trên BEV. So sánh v1/v2: có ở v1."
+  },
+  {
+    "ep": "01-id-P20223-40",
+    "root_cause": "MDL",
+    "evidence": "01-id-P20223-40 (id, cls=2, 4 frame, track_len=9, dist_med=39.99m, pts_med=72.0, pts_min=46, near_gap=false, co_eps=31, score=0.93, iou=0.76): ID switch không sát gap (near_gap=false), có hỗ trợ LiDAR (pts_med=72.0) iou=0.76, other_ids=[1339, 1350]; nhãn di chuyển ổn định (lab_size_jump=None, lab_yaw_jump=None), nghi tracker/model v2 (MDL). So sánh v1/v2: có ở v1."
+  },
+  {
+    "ep": "04-id-L1246-23",
+    "root_cause": "MDL",
+    "evidence": "04-id-L1246-23 (id, cls=1, 1 frame, track_len=8, dist_med=22.97m, pts_med=390.0, pts_min=390, near_gap=false, co_eps=40, speed~5.5m/s, score=0.93, iou=0.90): ID switch không sát gap (near_gap=false), có hỗ trợ LiDAR (pts_med=390.0) iou=0.90, other_ids=[20127, 20176]; nhãn di chuyển ổn định (lab_size_jump=0.38, lab_yaw_jump=29.5), nghi tracker/model v2 (MDL). So sánh v1/v2: không có ở v1 (chỉ v2)."
+  },
+  {
+    "ep": "03-size-L1221-19",
+    "root_cause": "PRC",
+    "evidence": "03-size-L1221-19 (size, cls=3, 1 frame, track_len=2, dist_med=42.01m, pts_med=264.0, pts_min=264, near_gap=true, co_eps=12, speed~8.7m/s, score=0.94, iou=0.58): mismatch kích thước sát khoảng đứt (near_gap=true, co_eps=12), lab_size_jump=0.68; nghi PRC/đồng bộ quanh gap, cần đối chiếu v1. So sánh v1/v2: không có ở v1 (chỉ v2)."
+  },
+  {
+    "ep": "03-id-L1329-47",
+    "root_cause": "SNS",
+    "evidence": "03-id-L1329-47 (id, cls=1, 1 frame, track_len=25, dist_med=22.21m, pts_med=0.0, pts_min=0, near_gap=false, co_eps=16, speed~0.1m/s, score=0.48, iou=0.95): track có ID switch nhưng hộp không có điểm LiDAR (pts_med=0, pts_min=0) ở 22.21 m, score=0.479; nghi SNS/thiếu hỗ trợ điểm làm tracker mất ổn định. So sánh v1/v2: có ở v1."
+  },
+  {
+    "ep": "05-size-L1480-37",
+    "root_cause": "LBL",
+    "evidence": "05-size-L1480-37 (size, cls=3, 2 frame, track_len=2, dist_med=51.45m, pts_med=191.0, pts_min=114, near_gap=true, co_eps=4, speed~0.8m/s, score=0.93, iou=0.57): mismatch kích thước với nhãn nhảy kích thước lớn (lab_size_jump=4.58, lab_yaw_jump=3.8 deg), có điểm LiDAR (pts_med=191.0); nghi LBL (hộp nhãn không ổn định), cần so với đám điểm. So sánh v1/v2: không có ở v1 (chỉ v2)."
+  },
+  {
+    "ep": "05-id-L1142-16",
+    "root_cause": "MDL",
+    "evidence": "05-id-L1142-16 (id, cls=1, 1 frame, track_len=17, dist_med=32.71m, pts_med=129.0, pts_min=129, near_gap=false, co_eps=10, speed~10.6m/s, score=0.99, iou=0.79): ID switch không sát gap (near_gap=false), có hỗ trợ LiDAR (pts_med=129.0) iou=0.79, other_ids=[20038, 20081]; nhãn di chuyển ổn định (lab_size_jump=0.14, lab_yaw_jump=2.9), nghi tracker/model v2 (MDL). So sánh v1/v2: không có ở v1 (chỉ v2)."
+  },
+  {
+    "ep": "01-miss-L1237-21",
+    "root_cause": "MDL",
+    "evidence": "01-miss-L1237-21 (miss, cls=5, 4 frame, track_len=5, dist_med=20.26m, pts_med=65.5, pts_min=25, near_gap=false, co_eps=17, speed~1.7m/s): có đủ điểm LiDAR (pts_med=65.5, pts_min=25) và không sát gap (near_gap=false), nhưng model v2 vẫn miss; nghi MDL. So sánh v1/v2: không có ở v1 (chỉ v2). P1 slices: class 5 recall v2 44.3% (231/522) vs v1 84.5% (441/522)."
+  },
+  {
+    "ep": "04-miss-L1192-10",
+    "root_cause": "SNS",
+    "evidence": "04-miss-L1192-10 (miss, cls=1, 3 frame, track_len=6, dist_med=36.06m, pts_med=0.0, pts_min=0, near_gap=false, co_eps=22, speed~11.8m/s): hộp nhãn không có điểm LiDAR trong hộp (pts_med=0, pts_min=0) dù khoảng cách 36.06 m; dấu hiệu thiếu/che khuất cảm biến (SNS), không đủ hỗ trợ hình học cho detector. So sánh v1/v2: có ở v1. P1 slices: <8 điểm LiDAR recall v1 8.2% (73/888), v2 8.0% (71/888)."
+  },
+  {
+    "ep": "05-miss-L1503-43",
+    "root_cause": "SNS",
+    "evidence": "05-miss-L1503-43 (miss, cls=1, 3 frame, track_len=6, dist_med=34.27m, pts_med=0.0, pts_min=0, near_gap=false, co_eps=27, speed~0.4m/s): hộp nhãn không có điểm LiDAR trong hộp (pts_med=0, pts_min=0) dù khoảng cách 34.27 m; dấu hiệu thiếu/che khuất cảm biến (SNS), không đủ hỗ trợ hình học cho detector. So sánh v1/v2: có ở v1. P1 slices: <8 điểm LiDAR recall v1 8.2% (73/888), v2 8.0% (71/888)."
+  },
+  {
+    "ep": "01-miss-L1242-22",
+    "root_cause": "LBL",
+    "evidence": "01-miss-L1242-22 (miss, cls=5, 5 frame, track_len=6, dist_med=21.9m, pts_med=40.5, pts_min=14, near_gap=false, co_eps=29, speed~1.5m/s): nhãn có bước nhảy hướng lớn (lab_yaw_jump=150.0 deg) trong khi vẫn có điểm LiDAR (pts_med=40.5); nghi lỗi nhãn (LBL), cần kiểm tra hướng hộp trên BEV. So sánh v1/v2: không có ở v1 (chỉ v2). P1 slices: class 5 recall v2 44.3% (231/522) vs v1 84.5% (441/522)."
+  },
+  {
+    "ep": "05-miss-L1500-41",
+    "root_cause": "MDL",
+    "evidence": "05-miss-L1500-41 (miss, cls=1, 3 frame, track_len=5, dist_med=44.62m, pts_med=104.0, pts_min=0, near_gap=false, co_eps=20, speed~8.2m/s): có đủ điểm LiDAR (pts_med=104.0, pts_min=0) và không sát gap (near_gap=false), nhưng model v2 vẫn miss; nghi MDL. So sánh v1/v2: có ở v1."
+  },
+  {
+    "ep": "01-miss-L1347-39",
+    "root_cause": "MDL",
+    "evidence": "01-miss-L1347-39 (miss, cls=5, 10 frame, track_len=16, dist_med=14.11m, pts_med=85.5, pts_min=3, near_gap=false, co_eps=76, speed~0.1m/s): có đủ điểm LiDAR (pts_med=85.5, pts_min=3) và không sát gap (near_gap=false), nhưng model v2 vẫn miss; nghi MDL. So sánh v1/v2: không có ở v1 (chỉ v2). P1 slices: class 5 recall v2 44.3% (231/522) vs v1 84.5% (441/522)."
+  },
+  {
+    "ep": "04-miss-L1201-8",
+    "root_cause": "PRC",
+    "evidence": "04-miss-L1201-8 (miss, cls=1, 5 frame, track_len=5, dist_med=20.08m, pts_med=0.0, pts_min=0, near_gap=true, co_eps=26, speed~0.0m/s): miss gần khoảng đứt dữ liệu (near_gap=true, co_eps=26) và hộp nhãn không có điểm LiDAR (pts_med=0, pts_min=0) ở khoảng cách 20.08 m; PRC và SNS đều khớp. Phép đo phân biệt: nếu miss chỉ tập trung ở 1-2 frame quanh gap và v1 cũng miss tại vị trí gap, nghi PRC; nếu 0 điểm lặp lại ở episode trong lẫn ngoài gap thì nghi SNS. So sánh v1/v2: có ở v1. P1 slices: gần khoảng đứt recall v2 88.2% (515/584) vs v1 93.2% (544/584); <8 điểm LiDAR v1 8.2% (73/888), v2 8.0% (71/888)."
+  },
+  {
+    "ep": "02-miss-L1189-9",
+    "root_cause": "LBL",
+    "evidence": "02-miss-L1189-9 (miss, cls=5, 5 frame, track_len=6, dist_med=23.04m, pts_med=57.0, pts_min=28, near_gap=false, co_eps=21, speed~1.2m/s): nhãn có bước nhảy hướng lớn (lab_yaw_jump=56.0 deg) trong khi vẫn có điểm LiDAR (pts_med=57.0); nghi lỗi nhãn (LBL), cần kiểm tra hướng hộp trên BEV. So sánh v1/v2: không có ở v1 (chỉ v2). P1 slices: class 5 recall v2 44.3% (231/522) vs v1 84.5% (441/522)."
+  },
+  {
+    "ep": "03-miss-L1307-34",
+    "root_cause": "MDL",
+    "evidence": "03-miss-L1307-34 (miss, cls=4, 3 frame, track_len=12, dist_med=10.07m, pts_med=416.0, pts_min=343, near_gap=false, co_eps=2, speed~6.8m/s): có đủ điểm LiDAR (pts_med=416.0, pts_min=343) và không sát gap (near_gap=false), nhưng model v2 vẫn miss; nghi MDL. So sánh v1/v2: không có ở v1 (chỉ v2)."
+  },
+  {
+    "ep": "04-miss-L1393-52",
+    "root_cause": "MDL",
+    "evidence": "04-miss-L1393-52 (miss, cls=5, 3 frame, track_len=5, dist_med=16.77m, pts_med=90.0, pts_min=26, near_gap=false, co_eps=8, speed~0.2m/s): có đủ điểm LiDAR (pts_med=90.0, pts_min=26) và không sát gap (near_gap=false), nhưng model v2 vẫn miss; nghi MDL. So sánh v1/v2: không có ở v1 (chỉ v2). P1 slices: class 5 recall v2 44.3% (231/522) vs v1 84.5% (441/522)."
+  },
+  {
+    "ep": "03-fp-P20159-22",
+    "root_cause": "PRC",
+    "evidence": "03-fp-P20159-22 (fp, cls=4, 3 frame, track_len=4, dist_med=56.77m, pts_med=22.0, pts_min=16, near_gap=true, co_eps=87, score=0.63): dự đoán FP xuất hiện sát khoảng đứt dữ liệu (near_gap=true, co_eps=87), score=0.63, hỗ trợ điểm phía dự đoán pts_med=22.0; nghi PRC/lệch căn chỉnh quanh gap, cần đối chiếu v1. So sánh v1/v2: có ở v1. P1 slices: gần khoảng đứt recall v2 88.2% (515/584) vs v1 93.2% (544/584)."
+  },
+  {
+    "ep": "03-miss-L1259-48",
+    "root_cause": "SNS",
+    "evidence": "03-miss-L1259-48 (miss, cls=1, 3 frame, track_len=39, dist_med=19.67m, pts_med=0.0, pts_min=0, near_gap=false, co_eps=25, speed~10.9m/s): hộp nhãn không có điểm LiDAR trong hộp (pts_med=0, pts_min=0) dù khoảng cách 19.67 m; dấu hiệu thiếu/che khuất cảm biến (SNS), không đủ hỗ trợ hình học cho detector. So sánh v1/v2: có ở v1. P1 slices: <8 điểm LiDAR recall v1 8.2% (73/888), v2 8.0% (71/888)."
+  },
+  {
+    "ep": "05-miss-L1206-9",
+    "root_cause": "SNS",
+    "evidence": "05-miss-L1206-9 (miss, cls=1, 3 frame, track_len=13, dist_med=46.96m, pts_med=7.0, pts_min=7, near_gap=false, co_eps=21, speed~10.6m/s): hỗ trợ LiDAR rất thưa (pts_med=7.0, pts_min=7) ở khoảng cách xa 46.96 m; nghi SNS do mật độ điểm thấp. So sánh v1/v2: có ở v1. P1 slices: <8 điểm LiDAR recall v1 8.2% (73/888), v2 8.0% (71/888)."
+  },
+  {
+    "ep": "03-fp-P20146-22",
+    "root_cause": "PRC",
+    "evidence": "03-fp-P20146-22 (fp, cls=1, 3 frame, track_len=4, dist_med=86.72m, pts_med=13.0, pts_min=10, near_gap=true, co_eps=87, score=0.65): dự đoán FP xuất hiện sát khoảng đứt dữ liệu (near_gap=true, co_eps=87), score=0.65, hỗ trợ điểm phía dự đoán pts_med=13.0; nghi PRC/lệch căn chỉnh quanh gap, cần đối chiếu v1. So sánh v1/v2: không có ở v1 (chỉ v2). P1 slices: gần khoảng đứt recall v2 88.2% (515/584) vs v1 93.2% (544/584)."
+  },
+  {
+    "ep": "03-miss-L1259-22",
+    "root_cause": "PRC",
+    "evidence": "03-miss-L1259-22 (miss, cls=1, 7 frame, track_len=39, dist_med=60.55m, pts_med=0.0, pts_min=0, near_gap=true, co_eps=115, speed~10.9m/s): miss gần khoảng đứt dữ liệu (near_gap=true, co_eps=115) và hộp nhãn không có điểm LiDAR (pts_med=0, pts_min=0) ở khoảng cách 60.55 m; PRC và SNS đều khớp. Phép đo phân biệt: nếu các track miss dồn ở đúng 1-2 frame quanh gap và v1 cùng miss đúng vị trí đó, nghi PRC; nếu miss theo mẫu 0 điểm ở nhiều vị trí ngoài gap thì nghi SNS. So sánh v1/v2: có ở v1. P1 slices: gần khoảng đứt recall v2 88.2% (515/584) vs v1 93.2% (544/584); <8 điểm LiDAR v1 8.2% (73/888), v2 8.0% (71/888)."
+  },
+  {
+    "ep": "03-miss-L1341-46",
+    "root_cause": "SNS",
+    "evidence": "03-miss-L1341-46 (miss, cls=4, 5 frame, track_len=9, dist_med=13.63m, pts_med=0.0, pts_min=0, near_gap=false, co_eps=33, speed~5.7m/s): hộp nhãn không có điểm LiDAR trong hộp (pts_med=0, pts_min=0) dù khoảng cách 13.63 m; dấu hiệu thiếu/che khuất cảm biến (SNS), không đủ hỗ trợ hình học cho detector. So sánh v1/v2: có ở v1. P1 slices: <8 điểm LiDAR recall v1 8.2% (73/888), v2 8.0% (71/888)."
+  }
+]

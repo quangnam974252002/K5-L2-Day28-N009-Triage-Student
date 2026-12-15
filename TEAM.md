@@ -1,7 +1,7 @@
 # Thành viên và phân công · Day 28
 
 - Tên nhóm : N009
-- Mã nhóm dùng cho evalkit và giao diện : 009
+- Mã nhóm dùng cho evalkit và giao diện : N009
 
 | Họ và tên | MSSV | Vai trò | Phần việc |
 | --- | --- | --- | --- |
